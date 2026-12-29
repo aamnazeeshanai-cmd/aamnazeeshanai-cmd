@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Aamna Zeeshan 👋
 
-<!--
-**aamnazeeshanai-cmd/aamnazeeshanai-cmd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computer Science Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+I'm a Computer Science student passionate about technology, problem-solving, and building meaningful digital solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy exploring how software works, experimenting with new technologies, and turning ideas into practical projects.
+
+### 🚀 About Me
+
+- 🎓 Studying Computer Science.
+- 💻 Exploring Software Development and Programming.
+- 🤖 Interested in Artificial Intelligence and Machine Learning.
+- 📊 Exploring Data Science and Web Development.
+- 💡 Interested in the intersection of Technology and Entrepreneurship.
+- 🌱 Continuously learning, experimenting, and building.
+
+### 🛠️ Languages & Technologies
+
+- **Programming:** Python, C++
+- **Currently Exploring:** AI/ML, Data Science, Web Development
+- **Tools:** Git, GitHub, VS Code
+
+### 🎯 Current Goals
+
+- Strengthen my programming fundamentals.
+- Build practical software projects.
+- Explore AI-powered applications.
+- Develop problem-solving and analytical skills.
+- Turn innovative ideas into real-world solutions.
+
+### 📌 My Philosophy
+
+> Learn continuously. Build fearlessly. Improve consistently.
+
+---
+
+⭐ Thanks for visiting my profile!
