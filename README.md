@@ -49,3 +49,19 @@ I enjoy exploring how software works, experimenting with new technologies, and t
 
 ### Areas of Interest
 `Artificial Intelligence` · `Machine Learning` · `Data Science` · `Web Development` · `Software Engineering` · `Entrepreneurship`
+
+## 🚀 Featured Projects
+
+### 💰 SpendLens
+A Python-based expense tracking application designed to help users record and manage their expenses.
+
+- **Language:** Python
+- **Category:** Personal Finance / Expense Tracking
+- **Status:** Completed
+
+🔗 [View Repository](https://github.com/aamnazeeshanai-cmd/spendLens)
+
+---
+
+More projects coming soon!
+
